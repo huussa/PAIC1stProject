@@ -1,9 +1,10 @@
-[gd_scene load_steps=7 format=3 uid="uid://c3x4bycqmhr34"]
+[gd_scene load_steps=8 format=3 uid="uid://c3x4bycqmhr34"]
 
 [ext_resource type="Texture2D" uid="uid://wq84vplbaltl" path="res://assets/Terrain/Terrain (16x16).png" id="1_ftlgd"]
 [ext_resource type="PackedScene" uid="uid://btuu5hrgbot4x" path="res://Players/mask_dude.tscn" id="2_6ehle"]
 [ext_resource type="PackedScene" uid="uid://bmag4q6tfygp6" path="res://Levels/end_flag.tscn" id="3_6ehle"]
 [ext_resource type="PackedScene" uid="uid://b12oxyrhquyn8" path="res://Levels/start_flag.tscn" id="4_faoc1"]
+[ext_resource type="PackedScene" uid="uid://dr0lt1p84bafo" path="res://firepot.tscn" id="5_owrup"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_faoc1"]
 texture = ExtResource("1_ftlgd")
@@ -67,3 +68,9 @@ position = Vector2(1085, 561)
 
 [node name="MaskDude" parent="." instance=ExtResource("2_6ehle")]
 position = Vector2(59, 577)
+
+[node name="firepot" parent="." instance=ExtResource("5_owrup")]
+position = Vector2(212, 556)
+
+[node name="firepot2" parent="." instance=ExtResource("5_owrup")]
+position = Vector2(230, 556)
